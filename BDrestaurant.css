@@ -14,6 +14,8 @@ html body,
 header,
 main,
 footer {
+    max-width: 1140px;
+    margin: auto;
     background: #FFD700;
     font-family: 'Open Sans', sans-serif;
 }
@@ -24,14 +26,6 @@ h3 {
     font-family: 'Nunito', sans-serif;
 }
 
-body>.box {
-    max-width: 1140px;
-    background: var(--main-yellow);
-    margin: 0 auto;
-    box-shadow: 10px 0 15px rgba(0, 0, 0, 0.2),
-        -10px 0 15px rgba(0, 0, 0, 0.2);
-}
-
 body>.container {
     box-shadow: 10px 0 15px rgba(0, 0, 0, 0.2),
         -10px 0 15px rgba(0, 0, 0, 0.2);
@@ -39,7 +33,6 @@ body>.container {
 
 body .container {
     padding: 0;
-
 }
 
 .go-top {
@@ -104,20 +97,22 @@ body .container {
     top: 70%;
     left: 50%;
     transform: translate(-50%, -50%);
+
     text-align: center;
     color: #FFFFFF;
 }
 
 .header-slide .slider-logo {
-    display: block;
-    width: 30%;
-    height: auto;
-    padding-top: 25px;
     position: absolute;
     top: 0;
     left: 50%;
     transform: translateX(-50%);
 
+    display: block;
+    width: 30%;
+    height: auto;
+
+    padding-top: 25px;
 }
 
 .slide-content h1 {
@@ -497,8 +492,9 @@ body .container {
 
 /* End About us */
 /* Food menu */
-.food-menu-heading {
+.food-menu .food-menu-heading {
     text-align: center;
+    margin-bottom: 0;
 }
 
 .food {
@@ -535,7 +531,7 @@ body .container {
 
 /* End Food Menu */
 /* Chef */
-.our-chef .container>.row {
+.our-chef>.row {
     margin: 0;
     padding: 40px 20px;
     background-color: #F2F2F2;
@@ -576,11 +572,6 @@ body .container {
 
 /*End Chef */
 /* Food Lover Slider */
-.food-lover-slider {
-    /* background-color: #FFFFFF; */
-    /* padding: 40px 0; */
-}
-
 #carouselExampleIndicators {
     width: 80%;
     margin: 0 auto;
@@ -720,7 +711,7 @@ body .container {
     margin: 0;
 }
 
-footer .container .section-box {
+footer .row {
     background-color: var(--dark-green);
     color: var(--main-yellow);
     padding: 20px;
@@ -810,8 +801,6 @@ footer span {
         padding-bottom: 30px;
     }
 
-
-
     .header-slide .slider-logo {
         width: 25vh;
     }
@@ -887,15 +876,13 @@ footer span {
         padding-bottom: 50px !important;
     }
 
-    .about-us>.container>.row,
-    .food-menu>.container>.row,
-    .our-chef>.container>.row,
-    .contact-us>.container>.row {
-        padding-left: 0 !important;
-        padding-right: 0 !important;
+    .container .section-box,
+    .our-chef>.row {
+        padding-left: 0;
+        padding-right: 0;
     }
 
-    .food-menu .container>.row {
+    .food-menu>.row {
         padding-top: 0 !important;
     }
 
@@ -990,18 +977,18 @@ footer span {
 
     /* End Chef */
     /* Food lover */
-    .food-lover-slider {
+    .food-lover-slider .section-box {
         background-color: #FFF7CC !important;
     }
 
     #carouselExampleIndicators {
-        width: 94%;
+        width: 96%;
     }
 
     .lover-content {
         text-align: center;
         min-height: 220px;
-        padding: 0 8px !important;
+        padding: 0 23px !important;
     }
 
     .lover-content h2 a {
@@ -1019,5 +1006,9 @@ footer span {
 
     .copyright {
         padding-bottom: 10px;
+    }
+
+    footer .col-md-6:first-child::after {
+        border-left: none;
     }
 }
