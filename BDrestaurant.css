@@ -270,10 +270,11 @@ body .container {
 .primary-menu>ul>li>a,
 .page p {
     display: block;
+    padding: 15px;
+
     text-decoration: none;
     font-size: 18px;
     color: var(--main-yellow);
-    padding: 15px;
 }
 
 .primary-menu>ul>li>*:hover {
@@ -350,8 +351,10 @@ body .container {
     font-weight: 900;
     font-size: 45px;
     letter-spacing: 0.1em;
-    margin-bottom: 20px;
+
     text-align: center;
+    margin-bottom: 20px;
+
 }
 
 .about-us h1 {
@@ -360,9 +363,10 @@ body .container {
 
 .about-us p a {
     display: inline-block;
-    background: var(--dark-green);
     padding: 10px;
     margin-right: 10px;
+
+    background: var(--dark-green);
     border-radius: 50%;
     color: var(--main-yellow);
     font-size: 14px;
@@ -385,6 +389,7 @@ body .container {
     font-size: 24px;
     font-weight: 800;
     text-align: justify;
+
     padding-top: 5px;
     padding-bottom: 15px;
     letter-spacing: 0.1em;
@@ -412,51 +417,47 @@ body .container {
 .size-input {
     display: flex;
     flex-direction: row;
+
     height: 38px;
+    padding-left: 15px;
+
     border-radius: 30px;
     border: 2px solid #DDDDDD;
-    padding-left: 15px;
 }
 
-.reservation-input input,
-.size-input input {
+.reservations input {
     width: 12ch;
     padding: 5px 0;
+
     border: none;
     outline: none;
     border-right: 2px solid #DDDDDD;
 }
 
-.reservation-input .input-icon {
-    background-color: #E9ECEF;
+.input-icon {
     display: flex;
     flex-direction: column;
     justify-content: center;
+
     padding: 0 10px;
+    background-color: #E9ECEF;
     border-radius: 0 30px 30px 0;
-}
 
-.size-input input {
-    border: none;
-}
-
-.size-input .input-icon {
-    position: absolute;
-    right: 0;
-    top: 50%;
-    transform: translateY(-50%);
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    font-size: 10px;
-    padding: 0 15px;
-    border-radius: 0 30px 30px 0;
 }
 
 .size-input {
     position: relative;
+    justify-content: space-between;
+}
+
+.size-input input {
+    border: none;
+    border-radius: 0 30px 30px 0;
+}
+
+.size-input .input-icon {
+    font-size: 9px;
+    background-color: transparent;
 }
 
 .size-list {
@@ -472,7 +473,6 @@ body .container {
     font-weight: 600;
     box-shadow: 0 0 5px 2px rgba(0, 0, 0, 0.3);
     list-style: none;
-
 }
 
 .size-list li {
@@ -521,6 +521,7 @@ body .container {
     display: block;
     color: var(--dark-green);
     padding-top: 15px;
+
     font-size: 16px;
     font-weight: 800;
     text-decoration: none;
@@ -529,9 +530,11 @@ body .container {
 
 .order-btn {
     display: inline-block;
-    background-color: var(--dark-green);
+
     color: var(--main-yellow);
     text-decoration: none;
+
+    background-color: var(--dark-green);
     border-radius: 30px;
     padding: 5px 25px;
 }
@@ -549,16 +552,21 @@ body .container {
     padding-bottom: 10px;
 }
 
+.chef-box {
+    padding-bottom: 20px;
+}
+
 .chef {
     border-radius: 5px;
     background-color: #FFFFFF;
     text-align: center;
-    padding-bottom: 25px;
+    padding-bottom: 15px;
 }
 
 .chef-name {
     display: block;
     padding-top: 15px;
+
     color: var(--dark-green);
     text-decoration: none;
     font-size: 24px;
@@ -611,6 +619,7 @@ body .container {
 .lover-content {
     background-color: #F2F2F2;
     border-radius: 5px;
+    padding-top: 50px;
 }
 
 .lover-content>* {
@@ -619,12 +628,13 @@ body .container {
 
 .lover-content h2 a {
     display: block;
+
+    padding-bottom: 5px;
     color: var(--dark-green);
     text-decoration: none;
     font-size: 22px;
     font-weight: 800;
-    padding-top: 50px;
-    padding-bottom: 5px;
+
 }
 
 .lover-content :nth-child(2) {
@@ -928,8 +938,8 @@ footer form .error {
     /* Reservation */
     .reservations {
         padding: 40px;
+        padding-bottom: 50px;
         background-color: #FFF7CC;
-        margin-top: 10px;
     }
 
     .reservations>* {
@@ -946,34 +956,23 @@ footer form .error {
         padding: 0;
     }
 
-    .reservation-input input {
+    .reservations input {
         width: 100%;
         padding-left: 15px;
         border-radius: 30px;
     }
 
-    .reservation-input .input-icon,
-    .size-input .input-icon {
+    .input-icon {
         position: absolute;
         display: inline-block;
         right: 0;
         top: 50%;
         transform: translateY(-50%);
-        padding: 5px 10px;
-    }
-
-    .size-input input {
-        width: 100%;
-        padding-left: 15px;
-        border-radius: 30px;
+        padding: 6px 10px;
     }
 
     .size-input .input-icon {
-        right: 15px !important;
-    }
-
-    .reservations {
-        padding-top: 50px;
+        padding: 0 15px;
     }
 
     /* End reservation */
@@ -982,8 +981,8 @@ footer form .error {
         padding-bottom: 30px;
     }
 
-    .chef {
-        padding-bottom: 15px;
+    .chef-box {
+        padding-bottom: 30px;
     }
 
     /* End Chef */
@@ -999,13 +998,15 @@ footer form .error {
     .lover-content {
         text-align: center;
         min-height: 220px;
-        padding: 0 23px !important;
+        padding: 0 23px;
     }
 
     .lover-content h2 a {
         padding-top: 10px;
     }
 
+    /* End Food lover */
+    /* Footer */
     .contact-us-info {
         padding-bottom: 30px;
     }

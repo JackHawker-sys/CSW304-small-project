@@ -87,16 +87,15 @@ const list = document.querySelector(".size-list");
 icon.addEventListener("click", () => {
     list.style.display = list.style.display === "block" ? "none" : "block"
 })
+
 const partySize = document.querySelector("#party-size");
 
 list.addEventListener("click", function (e) {
-    if (e.target.tagName === "LI") {
-        partySize.value = e.target.innerText;
-        list.style.display = "none";
-    }
+    partySize.value = e.target.innerText;
 });
+
 document.addEventListener("click", function (e) {
-    if (e.target.tagName !== icon.tagName) {
+    if (!icon.contains(e.target)) {
         list.style.display = "none";
     }
 });
