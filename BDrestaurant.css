@@ -397,7 +397,7 @@ body .container {
 .error {
     padding-left: 15px;
 
-    font-size: 14px;
+    font-size: 16px;
     font-style: italic;
     color: red;
 }
@@ -418,7 +418,8 @@ body .container {
     padding-left: 15px;
 }
 
-.reservation-input input {
+.reservation-input input,
+.size-input input {
     width: 12ch;
     padding: 5px 0;
     border: none;
@@ -436,16 +437,19 @@ body .container {
 }
 
 .size-input input {
-    width: 12ch;
-    padding: 5px 0;
     border: none;
-    outline: none;
 }
 
 .size-input .input-icon {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+
     display: flex;
     justify-content: center;
     align-items: center;
+
     font-size: 10px;
     padding: 0 15px;
     border-radius: 0 30px 30px 0;
@@ -458,14 +462,17 @@ body .container {
 .size-list {
     display: none;
     position: absolute;
-    background: var(--main-yellow);
-    color: var(--dark-green);
-    font-weight: 600;
-    width: 100%;
-    list-style: none;
     padding: 0;
     top: 100%;
     left: 0;
+    width: 100%;
+
+    background: #FFFFFF;
+    color: var(--dark-green);
+    font-weight: 600;
+    box-shadow: 0 0 5px 2px rgba(0, 0, 0, 0.3);
+    list-style: none;
+
 }
 
 .size-list li {
@@ -783,6 +790,10 @@ footer span {
     padding: 5px 30px;
 }
 
+footer form .error {
+    color: #FFFFFF;
+}
+
 @media (max-width: 768px) {
     .box {
         width: 100vw !important;
@@ -982,7 +993,7 @@ footer span {
     }
 
     #carouselExampleIndicators {
-        width: 96%;
+        width: 94%;
     }
 
     .lover-content {

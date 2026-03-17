@@ -228,3 +228,16 @@ messageBtn.addEventListener("click", function () {
     }
 
 });
+
+//Footer email
+const FEmail = document.querySelector("#footer-email");
+
+const FEmailE = document.querySelector("#f-email-error");
+
+document.querySelector("#footer-btn").addEventListener("click", function () {
+    if (!FEmail.value) {
+        FEmailE.innerText = "*Email must be filled!";
+    } else {
+        FEmailE.innerText = "";
+    }
+})

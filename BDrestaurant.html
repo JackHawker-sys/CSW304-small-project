@@ -163,7 +163,8 @@
 
                                 <div>
                                     <div class="size-input">
-                                        <div><input type="text" name="party-size" id="party-size"
+                                        <div>
+                                            <input type="text" name="party-size" id="party-size"
                                                 placeholder="Party Size">
                                         </div>
                                         <i class="fa-solid fa-sort input-icon" id="size-toggle"></i>
@@ -483,14 +484,16 @@
                     </div>
                     <div class="col-md-6">
                         <p class="footer-info">Get Latest Food Information</p>
-                        <form action="submit">
+                        <form>
                             <div class="footer-form">
                                 <div>
-                                    <input type="text" name="footer-email" id="footerEmail"
+                                    <input type="text" name="footer-email" id="footer-email"
                                         placeholder="Enter Your Email">
+
                                 </div>
-                                <div><button>Submit</button></div>
+                                <div><button type="button" id="footer-btn">Submit</button></div>
                             </div>
+                            <div class="error" id="f-email-error"></div>
                         </form>
                     </div>
 
