@@ -80,7 +80,6 @@ setInterval(() => {
 updateDots();
 
 // Reservation
-// Size input
 const icon = document.querySelector("#size-toggle");
 const list = document.querySelector(".size-list");
 
@@ -188,44 +187,31 @@ bookBtn.addEventListener("click", function () {
 });
 
 // Main form
-const name = document.querySelector("#name");
+const Mname = document.querySelector("#name");
 const email = document.querySelector("#email");
-const subject = document.querySelector("#subject");
-const message = document.querySelector("#message");
 
 const nameE = document.querySelector("#name-error");
 const emailE = document.querySelector("#email-error");
-const subjectE = document.querySelector("#subjec-error");
-const messageE = document.querySelector("#message-error");
 
 const messageBtn = document.querySelector("#message-btn");
 
 messageBtn.addEventListener("click", function () {
 
-    if (!name.value) {
+    if (!Mname.value) {
         nameE.innerText = "*Name must be filled!";
+        Mname.parentElement.classList.remove("mb-4")
     } else {
         nameE.innerText = "";
+        Mname.parentElement.classList.add("mb-4")
     }
 
     if (!email.value) {
         emailE.innerText = "*Email must be filled!";
+        email.parentElement.classList.remove("mb-4")
     } else {
         emailE.innerText = "";
+        email.parentElement.classList.add("mb-4")
     }
-
-    if (!subject.value) {
-        subjectE.innerText = "*Subject must be filled!";
-    } else {
-        subjectE.innerText = "";
-    }
-
-    if (!message.value) {
-        messageE.innerText = "*Message must be filled!";
-    } else {
-        messageE.innerText = "";
-    }
-
 });
 
 //Footer email
